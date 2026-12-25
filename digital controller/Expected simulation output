@@ -1,0 +1,25 @@
+Digital Controller Simulation
+
+Reset Enable A B | Expected Observed
+
+0     0    0 0 |    0        0
+0     0    0 1 |    0        0
+0     0    1 0 |    0        0
+0     0    1 1 |    0        0
+0     1    0 0 |    0        0
+0     1    0 1 |    0        0
+0     1    1 0 |    0        0
+0     1    1 1 |    1        1
+1     0    0 0 |    0        0
+1     0    0 1 |    0        0
+1     0    1 0 |    0        0
+1     0    1 1 |    0        0
+1     1    0 0 |    0        0
+1     1    0 1 |    0        0
+1     1    1 0 |    0        0
+1     1    1 1 |    0        0
+
+Missing input: Expected X, Observed x
+Reset priority: Expected 0, Observed 0
+
+PASS: All 18 checks completed successfully.
